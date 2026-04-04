@@ -26,14 +26,6 @@ const profileRoutes = require("./routes/profile");
 
 const dbUrl=process.env.ATLASDB_URL;
 console.log("DB URL:", process.env.ATLASDB_URL);
-        //calling main 
-  // main() 
-  // .then(()=>{ console.log("connected"); })
-  // .catch((err)=> {
-  //   console.log("something is wrong , Plz try again later")
-  //  }) 
-
-// async function main() { await mongoose.connect(dbUrl); } 
 
 async function main() {
   await mongoose.connect(dbUrl);
@@ -51,6 +43,9 @@ main().catch(err => console.error(err));
 
 
 // app.get("/",(req,res)=>{ res.send("yeah"); });
+app.get("/", (req, res) => {
+  res.redirect("/listings");
+});
 
 
 app.set("view engine","ejs"); 
@@ -87,8 +82,8 @@ store.on("error",(err)=>{
  
 
 app.use(session(sessionOptions));
- app.use(flash());
-  app.use(passport.initialize()); 
+app.use(flash());
+app.use(passport.initialize()); 
 app.use(passport.session()); passport.use(new LocalStrategy(User.authenticate()));
 passport.serializeUser(User.serializeUser()); passport.deserializeUser(User.deserializeUser()); 
 
@@ -102,12 +97,15 @@ app.use("/",userRouter);
  app.use("/bookings", bookingRoutes); 
 app.use("/payments", paymentsRouter); 
 app.use("/profile",profileRoutes) // Page not found error 
-app.use((req, res) => { res.status(404).send("Page Not Found"); }); 
+app.use((req, res) => 
+  { 
+    res.status(404).send("Page Not Found"); 
+  }); 
                   // error handler
 app.use((err,req,res,next)=>{ let{ statusCode=500,message="Something went wrong!"}=err;
 res.status(statusCode).render("error.ejs",{ message }); }) 
 
-//app.listen(8080,()=>{ console.log("i am working"); })
+ 
 
 const PORT = process.env.PORT || 8080;
 app.listen(PORT, () => {
