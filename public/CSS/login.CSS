@@ -1,0 +1,85 @@
+ 
+/* Page background */
+body{
+  background:#f6f7f9;
+}
+
+/* Login card */
+.login-card{
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+  transition:all 0.3s ease;
+  min-width: 360px;
+  
+}
+ 
+/* subtle hover */
+.login-card:hover{
+  transform:translateY(-3px);
+  box-shadow:0 15px 40px rgba(0,0,0,0.12);
+}
+
+/* Heading */
+.login-card h2{
+  font-weight:600;
+}
+
+/* Inputs */
+.login-card .form-control{
+  padding:12px 14px;
+  border-radius:10px;
+  border:1px solid #e0e0e0;
+  transition:0.2s;
+}
+
+.login-card .form-control:focus{
+  border-color:#000;
+  box-shadow:none;
+}
+
+/* Login button */
+.login-card .btn{
+  padding:12px;
+  border-radius:10px;
+  font-weight:500;
+  transition:0.3s;
+}
+
+.login-card .btn:hover{
+  transform:scale(1.02);
+}
+
+ 
+.auth-page .navbar{
+  background:#EBEBEB !important;
+  box-shadow:none !important;
+  border-bottom:none !important;
+}
+.auth-page .navbar .nav-link,
+.auth-page .navbar .navbar-brand{
+    color: black !important;
+}
+
+.auth-page .navbar .nav-link:hover{
+    color: #120909 !important;
+}
+
+ @media(max-width:768px ){
+  .login-card{
+    width: 80%;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding: 25px;
+  }
+}
+ /* TABLET + LAPTOP + DESKTOP */
+@media(min-width:768px){
+  .login-card{
+    width: 450px;
+    margin-top: 1.5rem !important;
+    margin-bottom: 1.5rem;
+    padding: 25px;
+    
+  }
+}
+ 

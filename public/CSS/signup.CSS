@@ -1,0 +1,77 @@
+/* PAGE CENTER */
+.signup-page{
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background: #f7f7f7; */
+  
+}
+body{
+    background-color: #f7f7f7;
+}
+
+
+
+
+
+/* CARD */
+.signup-card{
+  background: white;
+  padding: 40px;
+  width: 450px;
+  border-radius: 18px;
+}
+
+/* INPUTS */
+.signup-card .form-control{
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* BUTTON */
+.signup-btn{
+  background: #222;
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: 500;
+}
+
+.signup-btn:hover{
+  background: #e03150;
+  color: white;
+}
+
+/* MOBILE */
+@media(max-width:768px ){
+  .signup-card{
+    width: 80%;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding: 25px;
+  }
+}
+ /* TABLET + LAPTOP + DESKTOP */
+@media(min-width:768px){
+  .signup-card{
+    width: 450px;
+       margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding: 25px;
+  }
+}
+
+.auth-page .navbar{
+  background:#EBEBEB !important;
+  box-shadow:none !important;
+  border-bottom:none !important;
+}
+.auth-page .navbar .nav-link,
+.auth-page .navbar .navbar-brand{
+    color: black !important;
+}
+
+.auth-page .navbar .nav-link:hover{
+    color: #120909 !important;
+}

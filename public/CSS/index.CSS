@@ -1,0 +1,94 @@
+
+  .filters-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* arrows */
+.scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+
+  border: none;
+  background: white;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  cursor: pointer;
+}
+
+.scroll-btn.left {
+  left: 5px;
+}
+
+.scroll-btn.right {
+  right: 5px;
+}
+
+.scroll-btn:hover {
+  background: #f0f0f0;
+}
+.scroll-btn {
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.scroll-btn.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+  #filters {
+  display: flex;
+  overflow-x: auto;    
+  white-space: nowrap;
+  gap: 2rem;
+  padding: 1rem 3rem;
+}
+    .filter{
+        flex: 0 0 auto;  
+        margin-top: 2rem;
+        text-align: center;
+        margin-right: 3rem;
+        opacity:0.7;
+        transition: 0.2s;
+    }
+    #filters::-webkit-scrollbar {
+       display: none; /* horizontal scroller nhi show hoga */
+      }
+    .filter p{
+      font-size:0.8rem;
+    }
+    .filter:hover{
+      opacity: 1;
+       transform: scale(1.1);
+      cursor: pointer;
+    }
+    .tax-info{
+      display:none;
+    }
+    .tax-toggle{
+      display: flex;
+      margin-top: 1.5rem;
+      flex: 0 0 auto;
+      margin-left: auto;
+      border: 1px solid rgb(180, 171, 171);
+       justify-content: center;
+      border-radius: 1rem;
+      align-items: center;
+      padding: 0px 1rem 0px 1rem;
+      height:3rem
+        /* font-size:0.8rem; */
+    }
+      /* removing arrow from mobile views */
+       @media (max-width: 768px) {
+       .scroll-btn {
+       display: none;
+        }
+       }
