@@ -1,87 +1,4 @@
  
-  
-  <!-- <style>
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: 'Segoe UI', sans-serif;
-      background: linear-gradient(to bottom, #dbe9f4, #f5f9ff);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-    }
-
-    .confirmation-box {
-      background: #fff;
-      padding: 40px;
-      border-radius: 12px;
-      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-      text-align: center;
-      max-width: 500px;
-    }
-
-    .confirmation-box h2 {
-      font-size: 28px;
-      color: #2e7d32;
-      margin-bottom: 20px;
-    }
-
-    .confirmation-box p {
-      font-size: 18px;
-      margin-bottom: 10px;
-    }
-
-    .details {
-      margin: 20px 0;
-      font-size: 16px;
-      color: #333;
-      line-height: 1.6;
-    }
-
-    .confirmation-box .btn {
-      display: inline-block;
-      margin-top: 20px;
-      padding: 12px 24px;
-      background-color: #d32f2f;
-      color: #fff;
-      text-decoration: none;
-      font-weight: bold;
-      border-radius: 6px;
-      transition: background 0.3s ease;
-    }
-
-    .confirmation-box .btn:hover {
-      background-color: #b71c1c;
-    }
-  </style>
- 
-<body>
-  <div class="confirmation-box">
-    <h2>🎉 Payment Successful!</h2>
-    <p>Your reservation has been confirmed.</p>
-    <hr>
-    <div class="details">
-      <strong><%= listing.title %></strong><br>
-      Check-in: <%= booking.checkIn.toDateString() %><br>
-      Check-out: <%= booking.checkOut.toDateString() %><br>
-      <hr>
-      Total Paid: <b>₹<%= booking.totalPrice %></b>
-    </div>
-
-    <a href="/dashboard" class="btn">Go to Dashboard</a>
-  </div>
-</body> -->
-
-
-
-
-
-
-
-
-
-
   <style>
   /* Base Styles */
   body {
@@ -216,17 +133,6 @@
     .confirmation-box .btn { padding: 10px 22px; font-size: 15px; }
   }
 
-  /* @media (max-width: 768px) {
-    body { padding: 20px; align-items: flex-start; }
-    .confirmation-box { padding: 30px 20px; width: 100%; }
-    .confirmation-box h2 { font-size: 24px; }
-    .confirmation-box p { font-size: 15px; }
-    .details { font-size: 14px; }
-    .confirmation-box .btn { padding: 10px 20px; font-size: 14px; width: 100%; }
-    .checkmark { width: 40px; height: 40px; }
-  } */
-
-
    @media (max-width: 768px) {
   body {
     padding: 20px;
@@ -261,8 +167,6 @@
   }
 }
 </style>
-
-<body>
   <!-- Confetti container -->
    <div id="confetti-container"></div>
 
@@ -303,6 +207,6 @@
     <!-- Generate multiple confetti pieces -->
     setInterval(createConfetti, 150);
  </script>
-</body> 
+ 
 
  
