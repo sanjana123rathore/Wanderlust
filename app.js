@@ -50,7 +50,9 @@ main().catch(err => console.error(err));
 
 
 
-app.get("/",(req,res)=>{ res.send("yeah"); });
+// app.get("/",(req,res)=>{ res.send("yeah"); });
+
+
 app.set("view engine","ejs"); 
 app.set("views",path.join(__dirname,"views"));
 app.use(express.urlencoded({extended:true})); 
@@ -96,7 +98,8 @@ res.locals.currUser=req.user; res.locals.req = req; next(); })
 
 app.use("/listings",listingRouter);
 app.use("/listings/:id/reviews",reviewRouter); 
-app.use("/",userRouter); app.use("/bookings", bookingRoutes); 
+app.use("/",userRouter);
+ app.use("/bookings", bookingRoutes); 
 app.use("/payments", paymentsRouter); 
 app.use("/profile",profileRoutes) // Page not found error 
 app.use((req, res) => { res.status(404).send("Page Not Found"); }); 
@@ -104,6 +107,11 @@ app.use((req, res) => { res.status(404).send("Page Not Found"); });
 app.use((err,req,res,next)=>{ let{ statusCode=500,message="Something went wrong!"}=err;
 res.status(statusCode).render("error.ejs",{ message }); }) 
 
-app.listen(8080,()=>{ console.log("i am working"); })
+//app.listen(8080,()=>{ console.log("i am working"); })
+
+const PORT = process.env.PORT || 8080;
+app.listen(PORT, () => {
+  console.log("Server running on", PORT);
+});
 
  
