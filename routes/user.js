@@ -5,8 +5,8 @@ const User = require("../models/user");
 const passport=require("passport");
 const { saveRedirectUrl } = require("../middlewares.js");
 const userController=require("../controllers/user.js");
-const { isLoggedin } = require("../middleware");
-const { upload } = require("../middleware");
+const { isLoggedin } = require("../middlewares.js");
+const { upload } = require("../middlewares.js");
 
 router.get("/signup", userController.renderSignupform);
 

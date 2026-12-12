@@ -6,8 +6,8 @@ const ExpressError=require("../utils/ExpressError.js");
 const { listingSchema,reviewSchema }=require("../Schema.js");
 const Review=require("../models/reviews.js");
 const Listing = require("../models/listing.js");
-const {isLoggedin}=require("../middleware.js");
-const {isAuthor}=require("../middleware.js");
+const {isLoggedin}=require("../middlewares.js");
+const {isAuthor}=require("../middlewares.js");
 const reviewController=require("../controllers/reviews.js");
 
 //review validate schema
