@@ -6,7 +6,7 @@ module.exports.updateProfile = async (req, res) => {
     const updateData = { username, email, phone };
 
     if (req.file) {
-      updateData.avatar = "/" + req.file.path.replace(/\\/g, "/");
+      updateData.avatar = req.file.path;
     }
 
     await User.findByIdAndUpdate(req.user._id, updateData);
