@@ -25,7 +25,6 @@ const paymentsRouter = require("./routes/payment");
 const profileRoutes = require("./routes/profile"); 
 
 const dbUrl=process.env.ATLASDB_URL;
-console.log("DB URL:", process.env.ATLASDB_URL);
 
 async function main() {
   await mongoose.connect(dbUrl);
