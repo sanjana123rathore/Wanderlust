@@ -3,7 +3,7 @@ const router = express.Router();
 const Listing=require("../models/listing.js");
 const Booking=require("../models/booking.js");
 const bookingController = require("../controllers/booking");
- const {isLoggedin}=require("../middleware.js");
+ const {isLoggedin}=require("../middlewares.js");
 // Create booking
 router.post("/create",  (req, res, next) => {
   console.log("✅ /bookings/create route reached");
