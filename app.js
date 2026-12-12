@@ -42,7 +42,6 @@ main().catch(err => console.error(err));
 
 
 
-// app.get("/",(req,res)=>{ res.send("yeah"); });
 app.get("/", (req, res) => {
   res.redirect("/listings");
 });

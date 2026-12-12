@@ -1,7 +1,7 @@
 const Listing=require("./models/listing.js");
 const Review = require("./models/reviews.js");
 const multer = require("multer");
-const { storage } = require("./cloudConfig");
+const { storage } = require("./cloudConfig.js");
 const upload = multer({ storage });
 
 
